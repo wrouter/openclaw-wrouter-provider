@@ -1,8 +1,15 @@
 # wrouter-provider
 
+[![ClawHub](https://img.shields.io/badge/ClawHub-wrouter--provider-orange)](https://clawhub.ai/plugins/wrouter-provider)
+[![Family](https://img.shields.io/badge/type-code--plugin-blue)](https://clawhub.ai/plugins/wrouter-provider)
+
 A standalone [OpenClaw](https://github.com/openclaw/openclaw) **provider plugin**
 that adds [WRouter](https://wrouter.ai) — an OpenAI-compatible AI gateway — as a
-model provider.
+model provider. Published on ClawHub: **<https://clawhub.ai/plugins/wrouter-provider>**
+
+```bash
+clawhub package inspect wrouter-provider   # review, then install as an OpenClaw provider plugin
+```
 
 > Published as an independent ClawHub provider plugin per OpenClaw core policy
 > (optional third-party providers live outside bundled core; the generic custom
