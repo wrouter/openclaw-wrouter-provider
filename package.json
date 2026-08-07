@@ -1,7 +1,7 @@
 {
-  "name": "@openclaw/wrouter-provider",
+  "name": "wrouter-provider",
   "version": "2026.7.2",
-  "description": "OpenClaw WRouter provider plugin.",
+  "description": "OpenClaw WRouter provider plugin — OpenAI-compatible gateway (wrouter.ai/v1) as a self-serve ClawHub provider.",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/wrouter/openclaw-wrouter-provider.git"
@@ -15,9 +15,9 @@
       "./index.ts"
     ],
     "install": {
-      "clawhubSpec": "clawhub:@openclaw/wrouter-provider",
-      "npmSpec": "@openclaw/wrouter-provider",
-      "defaultChoice": "npm",
+      "clawhubSpec": "clawhub:wrouter-provider",
+      "npmSpec": "wrouter-provider",
+      "defaultChoice": "clawhub",
       "minHostVersion": ">=2026.6.8"
     },
     "compat": {
@@ -29,7 +29,7 @@
     },
     "release": {
       "publishToClawHub": true,
-      "publishToNpm": true
+      "publishToNpm": false
     }
   }
 }

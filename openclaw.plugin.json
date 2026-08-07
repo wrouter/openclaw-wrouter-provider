@@ -1,5 +1,6 @@
 {
   "id": "wrouter",
+  "name": "WRouter Provider",
   "activation": {
     "onStartup": false
   },
